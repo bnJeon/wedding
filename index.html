@@ -212,11 +212,11 @@ body.lock { overflow: hidden; }
     <h2>오시는 길</h2>
     <div class="place">
       <div class="hall">웨딩산</div>
-      <div style="font-size:.95rem;margin-top:4px">충청북도 청주시 상당구 낭성면 산성로 690</div><div style="color:var(--sub);font-size:.85rem"><mark class="todo">대표 전화</mark></div>
-      <div class="map">청주 상당구 낭성면 · 지도 앱 버튼으로 바로 길 찾기</div>
-      <div class="btns"><a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EB%82%AD%EC%84%B1%EB%A9%B4%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EB%82%AD%EC%84%B1%EB%A9%B4%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">카카오맵</a><button type="button" class="btn" id="copyAddr">주소 복사</button></div>
+      <div style="font-size:.95rem;margin-top:4px">충청북도 청주시 상당구 산성로 690</div><div style="color:var(--sub);font-size:.85rem"><mark class="todo">대표 전화</mark></div>
+      <div class="map">청주 상당구 · 지도 앱 버튼으로 바로 길 찾기</div>
+      <div class="btns"><a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">카카오맵</a><button type="button" class="btn" id="copyAddr">주소 복사</button></div>
       <div class="how">
-        <div><b>자가용</b>내비게이션에 "낭성면 산성로 690"을 입력해 주세요. <mark class="todo">청주 시내에서 약 ○○분</mark></div>
+        <div><b>자가용</b>내비게이션에 "청주 산성로 690"을 입력해 주세요. <mark class="todo">청주 시내에서 약 ○○분</mark></div>
         <div class="shuttle"><b>셔틀버스</b>
           <table><thead><tr><th></th><th>출발 (정시)</th><th>도착 (예상)</th></tr></thead><tbody>
             <tr class="grp"><th rowspan="3">갈 때</th><td>가경터미널 09:40</td><td>웨딩산 10:15</td></tr>
@@ -370,7 +370,7 @@ document.getElementById("copyLink").addEventListener("click", (e) => {
 });
 document.getElementById("copyAddr").addEventListener("click", (e) => {
   const b = e.currentTarget;
-  if (navigator.clipboard) navigator.clipboard.writeText("충청북도 청주시 상당구 낭성면 산성로 690").then(() => flash(b, "복사했어요"), () => flash(b, "복사가 안 돼요"));
+  if (navigator.clipboard) navigator.clipboard.writeText("충청북도 청주시 상당구 산성로 690").then(() => flash(b, "복사했어요"), () => flash(b, "복사가 안 돼요"));
   else flash(b, "복사가 안 돼요");
 });
 // 참석 의사: 응답은 구글 시트 '참석 응답'에 바로 저장돼요. SCRIPT_URL은 구글 Apps Script 웹 앱 주소예요.
