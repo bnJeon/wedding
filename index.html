@@ -42,6 +42,7 @@ section { padding-block: 56px 0; }
 h2 { font-family: var(--serif); font-size: 1.25rem; font-weight: 800; text-align: center; margin: 2px 0 24px; letter-spacing: .04em; text-wrap: balance; }
 .poem { font-family: var(--serif); text-align: center; font-size: 1rem; line-height: 2.1; margin: 0; }
 .family { margin-top: 32px; display: grid; gap: 8px; justify-items: center; font-size: .98rem; }
+.family strong { font-weight: 700; }
 .family b { font-family: var(--serif); font-size: 1.08rem; }
 .family span.rel { color: var(--sub); font-size: .85rem; padding-inline: 6px; }
 
@@ -183,8 +184,8 @@ body.lock { overflow: hidden; }
     <h2>초대합니다</h2>
     <p class="poem">겨울이 지나고 봄이 시작되는 3월,<br>서로에게 가장 편안한 사람이<br>평생의 짝이 되려 합니다.<br><br>새로운 출발을 하는 날,<br>가까이에서 축복해 주시면<br>더없는 기쁨으로 간직하겠습니다.</p>
     <div class="family">
-      <div>전영수 · 조영난<span class="rel">의 아들</span><b>병남</b></div>
-      <div>최문철 · 윤민정<span class="rel">의 딸</span><b>유진</b></div>
+      <div><strong>전영수</strong> · <strong>조영난</strong><span class="rel">의 아들</span><b>병남</b></div>
+      <div><strong>최문철</strong> · <strong>윤민정</strong><span class="rel">의 딸</span><b>유진</b></div>
     </div>
   </section>
 
@@ -212,9 +213,9 @@ body.lock { overflow: hidden; }
     <h2>오시는 길</h2>
     <div class="place">
       <div class="hall">웨딩산</div>
-      <div style="font-size:.95rem;margin-top:4px">충청북도 청주시 상당구 산성로 690</div><div style="color:var(--sub);font-size:.85rem"><mark class="todo">대표 전화</mark></div>
-      <div class="map">청주 상당구 · 지도 앱 버튼으로 바로 길 찾기</div>
-      <div class="btns"><a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">카카오맵</a><button type="button" class="btn" id="copyAddr">주소 복사</button></div>
+      <div style="font-size:.95rem;margin-top:4px">충북 청주시 상당구 낭성면 산성로 690(현암리 310)</div><div style="color:var(--sub);font-size:.85rem"><mark class="todo">대표 전화</mark></div>
+      <div class="map">청주 상당구 낭성면 · 지도 앱 버튼으로 바로 길 찾기</div>
+      <div class="btns"><a class="btn" href="https://map.naver.com/p/search/%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EB%82%AD%EC%84%B1%EB%A9%B4%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://map.kakao.com/?q=%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EB%82%AD%EC%84%B1%EB%A9%B4%20%EC%82%B0%EC%84%B1%EB%A1%9C%20690" target="_blank" rel="noopener">카카오맵</a><button type="button" class="btn" id="copyAddr">주소 복사</button></div>
       <div class="how">
         <div><b>자가용</b>내비게이션에 "청주 산성로 690"을 입력해 주세요. <mark class="todo">청주 시내에서 약 ○○분</mark></div>
         <div class="shuttle"><b>셔틀버스</b>
@@ -370,7 +371,7 @@ document.getElementById("copyLink").addEventListener("click", (e) => {
 });
 document.getElementById("copyAddr").addEventListener("click", (e) => {
   const b = e.currentTarget;
-  if (navigator.clipboard) navigator.clipboard.writeText("충청북도 청주시 상당구 산성로 690").then(() => flash(b, "복사했어요"), () => flash(b, "복사가 안 돼요"));
+  if (navigator.clipboard) navigator.clipboard.writeText("충북 청주시 상당구 낭성면 산성로 690").then(() => flash(b, "복사했어요"), () => flash(b, "복사가 안 돼요"));
   else flash(b, "복사가 안 돼요");
 });
 // 참석 의사: 응답은 구글 시트 '참석 응답'에 바로 저장돼요. SCRIPT_URL은 구글 Apps Script 웹 앱 주소예요.
